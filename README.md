@@ -7,6 +7,8 @@
   &nbsp; · &nbsp;
   <a href="https://www.instagram.com/deema.wazwaz/"><b>Instagram ↗</b></a>
   &nbsp; · &nbsp;
+  <a href="https://open.spotify.com/user/yeahiamdeema"><b>Spotify ♫</b></a>
+  &nbsp; · &nbsp;
   <a href="mailto:deemanidal@ieee.org"><b>Email ↗</b></a>
   <br/><br/>
   <sub>Discord: <b>deema_nidal</b> &nbsp; ♡ &nbsp; Full Snack Developer</sub>
@@ -53,4 +55,3 @@ I'm **Deema**, a Computer Science student at Palestine Polytechnic University (C
   <a href="https://www.linkedin.com/in/deema-wazwaz-0a7b272b3/">LinkedIn</a> &nbsp; / &nbsp;
   <a href="mailto:deemanidal@ieee.org">Say hello</a>
 </div>
-
