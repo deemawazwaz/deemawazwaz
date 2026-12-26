@@ -82,7 +82,7 @@ def render(data):
     template = template.replace('</defs>', '<linearGradient id="bar" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#535487"/><stop offset="1" stop-color="#bfa8ff"/></linearGradient></defs>')
     template = template.replace('</style>', '.starpoint{animation:twinkle 3.6s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.starpoint{animation:none}}</style>')
     chart = ['<path d="M31 175H969" stroke="#7768a0" opacity=".35"/>',
-        '<text x="32" y="206" font-family="monospace" font-size="12" letter-spacing="2" fill="#bdb3ec">365 DAYS / PUBLIC ACTIVITY</text>',
+        '<text x="32" y="206" font-family="monospace" font-size="12" letter-spacing="2" fill="#bdb3ec">LAST 365 DAYS</text>',
         f'<text x="29" y="274" font-family="Georgia,serif" font-weight="bold" font-size="65" fill="#f8f4ff">{total}</text>',
         '<text x="32" y="296" font-family="Arial,sans-serif" font-size="15" fill="#d3c9f0">contributions</text>',
         f'<text x="32" y="331" font-family="Arial,sans-serif" font-weight="bold" font-size="22" fill="#98e9e0">{active}</text>',
