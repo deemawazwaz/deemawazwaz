@@ -1,17 +1,18 @@
 <div align="center">
   <img src="https://github.com/deemawazwaz/deemawazwaz/raw/f53ce68379d3e2b87e0f4c21e35a3edd29c8744b/cover.svg" alt="Deema Wazwaz | Computer Science | AI, software and design" width="100%" />
   <br/><br/>
-  <a href="https://deemas-digital-canvas.lovable.app/"><b>✳ Portfolio</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/deema-wazwaz-0a7b272b3/"><b>LinkedIn ↗</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/deema.wazwaz/"><b>Instagram ↗</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://open.spotify.com/user/yeahiamdeema"><b>Spotify ♫</b></a>
-  &nbsp; · &nbsp;
-  <a href="mailto:deemanidal@ieee.org"><b>Email ↗</b></a>
+  <a href="https://deemas-digital-canvas.lovable.app/"><img src="https://img.shields.io/badge/%E2%9C%B3%20Portfolio-292449?style=for-the-badge" height="28" alt="✳ Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/deema-wazwaz-0a7b272b3/"><img src="https://img.shields.io/badge/LinkedIn-292449?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMyIgZmlsbD0iIzdmY2JmZiIvPjxjaXJjbGUgY3g9IjYuMiIgY3k9IjYuMiIgcj0iMS44IiBmaWxsPSIjMjkyNDQ5Ii8%2BPHBhdGggZmlsbD0iIzI5MjQ0OSIgZD0iTTQuNiA5aDMuMnYxMC40SDQuNnpNMTAgOWgzLjJ2MS40Yy44LTEuMSAxLjktMS43IDMuNi0xLjcgMyAwIDQuMiAyIDQuMiA1djUuN2gtMy4zdi01LjZjMC0xLjUtLjUtMi4yLTEuOC0yLjJzLTIuNSAxLTIuNSAyLjd2NS4xSDEweiIvPjwvc3ZnPg%3D%3D" height="28" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/deema.wazwaz/"><img src="https://img.shields.io/badge/Instagram-292449?style=for-the-badge&amp;logo=instagram&amp;logoColor=F3A2DA" height="28" alt="Instagram" /></a>
+  &nbsp;
+  <a href="https://open.spotify.com/user/yeahiamdeema"><img src="https://img.shields.io/badge/Spotify-292449?style=for-the-badge&amp;logo=spotify&amp;logoColor=62E796" height="28" alt="Spotify" /></a>
+  &nbsp;
+  <a href="mailto:deemanidal@ieee.org"><img src="https://img.shields.io/badge/%E2%9C%89%20Email-292449?style=for-the-badge" height="28" alt="✉ Email" /></a>
   <br/><br/>
-  <sub>Discord: <b>deema_nidal</b> &nbsp; ♡ &nbsp; Full Snack Developer</sub>
+  <img src="https://img.shields.io/badge/Discord%3A%20deema__nidal-292449?style=for-the-badge&amp;logo=discord&amp;logoColor=B8B3FF" height="28" alt="Discord: deema_nidal" /><br/>
+  <sub>♡ &nbsp; Full Snack Developer</sub>
 </div>
 
 ## 01 &nbsp; / &nbsp; Hello, world.
