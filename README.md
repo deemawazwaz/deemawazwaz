@@ -11,9 +11,9 @@
   &nbsp;
   <a href="https://wa.me/972594547026"><img src="https://img.shields.io/badge/WhatsApp-292449?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=62E796" height="28" alt="WhatsApp" /></a>
   &nbsp;
-  <a href="mailto:deemanidal@ieee.org"><img src="https://img.shields.io/badge/%E2%9C%89%20Email-292449?style=for-the-badge" height="28" alt="✉ Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=deemanidal%40ieee.org"><img src="https://img.shields.io/badge/%E2%9C%89%20Email-292449?style=for-the-badge" height="28" alt="Email via Gmail" /></a>
   <br/><br/>
-  <img src="https://img.shields.io/badge/Discord%3A%20deema__nidal-292449?style=for-the-badge&amp;logo=discord&amp;logoColor=B8B3FF" height="28" alt="Discord: deema_nidal" /><br/>
+  <a href="https://discord.com/channels/@me"><img src="https://img.shields.io/badge/Discord%3A%20deema__nidal-292449?style=for-the-badge&amp;logo=discord&amp;logoColor=B8B3FF" height="28" alt="Discord: deema_nidal" /></a><br/>
   <sub>♡ &nbsp; Full Snack Developer</sub>
 </div>
 
@@ -46,16 +46,6 @@ I'm **Deema**, a Computer Science student at Palestine Polytechnic University (C
 
 ## 04 &nbsp; / &nbsp; GitHub activity
 
-<a href="https://github.com/deemawazwaz#js-contribution-activity"><img src="./activity.svg" width="100%" alt="GitHub activity snapshot as of 26 December 2026: 81 contributions in the past year and five public repositories. Click to see current activity." /></a>
+<a href="https://github.com/deemawazwaz#js-contribution-activity"><img src="https://grag.rodriaum.com/graph?username=deemawazwaz&amp;days=31&amp;type=gradient&amp;bg_color=171933&amp;color=d5d1ff&amp;title_color=ebe8ff&amp;line=9f91ff&amp;point=70e7e1&amp;area=true&amp;area_color=7464d9&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Activity%20%2F%20Last%2031%20Days" width="100%" alt="Recent GitHub contribution activity (last 31 days)" /></a>
 
-<sub>GitHub-reported snapshot · <a href="https://github.com/deemawazwaz#js-contribution-activity">See current contribution activity ↗</a></sub>
-
----
-
-<div align="center">
-  <b>Curious minds. Thoughtful technology. Real-world impact.</b><br/><br/>
-  <a href="https://deemas-digital-canvas.lovable.app/">Portfolio</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/deema-wazwaz-0a7b272b3/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:deemanidal@ieee.org">Say hello</a>
-</div>
-
+<sub>Automatically refreshed from public GitHub activity via <a href="https://github.com/rodriaum/grag">GRAG</a> · <a href="https://github.com/deemawazwaz#js-contribution-activity">View full interactive history ↗</a></sub>
