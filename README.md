@@ -18,7 +18,7 @@
 
 I'm **Deema**, a Computer Science student at Palestine Polytechnic University (Class of 2027). I like making things that bridge AI, software, data and thoughtful interfaces. Learning by building, always.
 
-**Currently:** IEEE PPU WIE Vice Chair · Open to internships, technical programs and collaborations.
+**Open to:** internships, technical programs and collaborations.
 
 ## 02 &nbsp; / &nbsp; Selected work
 
@@ -55,3 +55,4 @@ I'm **Deema**, a Computer Science student at Palestine Polytechnic University (C
   <a href="https://www.linkedin.com/in/deema-wazwaz-0a7b272b3/">LinkedIn</a> &nbsp; / &nbsp;
   <a href="mailto:deemanidal@ieee.org">Say hello</a>
 </div>
+
