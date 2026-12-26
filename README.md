@@ -13,8 +13,7 @@
   &nbsp;
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=deemanidal%40ieee.org"><img src="https://img.shields.io/badge/%E2%9C%89%20Email-292449?style=for-the-badge" height="28" alt="Email via Gmail" /></a>
   <br/><br/>
-  <a href="https://discord.com/channels/@me"><img src="https://img.shields.io/badge/Discord%3A%20deema__nidal-292449?style=for-the-badge&amp;logo=discord&amp;logoColor=B8B3FF" height="28" alt="Discord: deema_nidal" /></a><br/>
-  <sub>♡ &nbsp; Full Snack Developer</sub>
+  <a href="https://discord.com/users/1295243691442573384"><img src="https://img.shields.io/badge/Discord%3A%20deema__nidal-292449?style=for-the-badge&amp;logo=discord&amp;logoColor=B8B3FF" height="28" alt="Discord: deema_nidal" /></a>
 </div>
 
 ## 01 &nbsp; / &nbsp; Hello, world.
@@ -46,6 +45,8 @@ I'm **Deema**, a Computer Science student at Palestine Polytechnic University (C
 
 ## 04 &nbsp; / &nbsp; GitHub activity
 
-<a href="https://github.com/deemawazwaz#js-contribution-activity"><img src="https://grag.rodriaum.com/graph?username=deemawazwaz&amp;days=31&amp;type=gradient&amp;bg_color=171933&amp;color=d5d1ff&amp;title_color=ebe8ff&amp;line=9f91ff&amp;point=70e7e1&amp;area=true&amp;area_color=7464d9&amp;hide_border=true&amp;radius=12&amp;custom_title=Contribution%20Activity%20%2F%20Last%2031%20Days" width="100%" alt="Recent GitHub contribution activity (last 31 days)" /></a>
+<a href="https://github.com/deemawazwaz#js-contribution-activity"><img src="./activity-orbit.svg" width="100%" alt="A year in orbit — the work behind the stars" /></a>
 
-<sub>Automatically refreshed from public GitHub activity via <a href="https://github.com/rodriaum/grag">GRAG</a> · <a href="https://github.com/deemawazwaz#js-contribution-activity">View full interactive history ↗</a></sub>
+<a href="https://github.com/deemawazwaz#js-contribution-activity"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deemawazwaz&amp;theme=tokyonight&amp;animation=draw&amp;name=Deema%20Wazwaz" width="100%" alt="GitHub contribution history and profile metrics for Deema Wazwaz" /></a>
+
+<sub>Live public GitHub data · <a href="https://github.com/deemawazwaz#js-contribution-activity">Explore the complete contribution calendar ↗</a></sub>
