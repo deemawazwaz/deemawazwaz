@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./cover.svg" alt="Deema Wazwaz | Computer Science | AI, software and design" width="100%" />
+  <img src="https://github.com/deemawazwaz/deemawazwaz/raw/f53ce68379d3e2b87e0f4c21e35a3edd29c8744b/cover.svg" alt="Deema Wazwaz | Computer Science | AI, software and design" width="100%" />
   <br/><br/>
   <a href="https://deemas-digital-canvas.lovable.app/"><b>✳ Portfolio</b></a>
   &nbsp; · &nbsp;
@@ -23,10 +23,10 @@ I'm **Deema**, a Computer Science student at Palestine Polytechnic University (C
 ## 02 &nbsp; / &nbsp; Selected work
 
 <p align="center">
-  <a href="https://github.com/chingu-voyages/V62-tier2-team-22"><img src="./masari.svg" width="49%" alt="Masari — UI/UX designer in a team building an AI-powered career planning app" /></a>
-  <a href="https://github.com/deemawazwaz/cardiac-patient-monitoring/blob/main/Cardiac_Project/README.md"><img src="./cardiac.svg" width="49%" alt="Cardiac Patient Monitoring — educational ML evaluation, not a diagnostic tool" /></a>
-  <a href="https://github.com/deemawazwaz/eclass-ai-lab"><img src="./eclass.svg" width="49%" alt="eClass AI — team academic prototype" /></a>
-  <a href="https://deemas-digital-canvas.lovable.app/#projects"><img src="./carbon.svg" width="49%" alt="Carbon Loop — collaborative environmental AI concept" /></a>
+  <a href="https://github.com/chingu-voyages/V62-tier2-team-22"><img src="https://github.com/deemawazwaz/deemawazwaz/raw/f53ce68379d3e2b87e0f4c21e35a3edd29c8744b/masari.svg" width="49%" alt="Masari — UI/UX designer in a team building an AI-powered career planning app" /></a>
+  <a href="https://github.com/deemawazwaz/cardiac-patient-monitoring/blob/main/Cardiac_Project/README.md"><img src="https://github.com/deemawazwaz/deemawazwaz/raw/f53ce68379d3e2b87e0f4c21e35a3edd29c8744b/cardiac.svg" width="49%" alt="Cardiac Patient Monitoring — educational ML evaluation, not a diagnostic tool" /></a>
+  <a href="https://github.com/deemawazwaz/eclass-ai-lab"><img src="https://github.com/deemawazwaz/deemawazwaz/raw/f53ce68379d3e2b87e0f4c21e35a3edd29c8744b/eclass.svg" width="49%" alt="eClass AI — team academic prototype" /></a>
+  <a href="https://deemas-digital-canvas.lovable.app/#projects"><img src="https://github.com/deemawazwaz/deemawazwaz/raw/f53ce68379d3e2b87e0f4c21e35a3edd29c8744b/carbon.svg" width="49%" alt="Carbon Loop — collaborative environmental AI concept" /></a>
 </p>
 
 <div align="center">
