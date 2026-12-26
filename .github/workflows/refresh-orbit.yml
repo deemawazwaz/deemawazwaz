@@ -1,0 +1,51 @@
+name: Refresh orbital contribution card
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - refresh-orbit.py
+      - activity-orbit.svg
+      - .github/workflows/refresh-orbit.yml
+permissions:
+  contents: write
+concurrency:
+  group: refresh-orbit
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Render public calendar
+        run: |
+          python3 refresh-orbit.py --output "$RUNNER_TEMP/activity-year.svg"
+          python3 -c 'import xml.etree.ElementTree as ET, os; ET.parse(os.environ["RUNNER_TEMP"]+"/activity-year.svg")'
+      - name: Publish generated SVG only
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch=activity-graphics
+          dest="$RUNNER_TEMP/orbit-output"
+          if git ls-remote --exit-code --heads origin "$branch" >/dev/null 2>&1; then
+            git fetch origin "$branch"
+            git worktree add --detach "$dest" "origin/$branch"
+          else
+            git worktree add --detach "$dest" HEAD
+            git -C "$dest" switch --orphan "$branch"
+          fi
+          cp "$RUNNER_TEMP/activity-year.svg" "$dest/activity-year.svg"
+          git -C "$dest" config user.name 'github-actions[bot]'
+          git -C "$dest" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C "$dest" add activity-year.svg
+          if git -C "$dest" diff --cached --quiet; then
+            echo "Card has not changed."
+          else
+            git -C "$dest" commit -m 'chore: render public contribution calendar'
+            git -C "$dest" push origin "HEAD:refs/heads/$branch"
+          fi
