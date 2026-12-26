@@ -9,6 +9,8 @@
   &nbsp;
   <a href="https://open.spotify.com/user/yeahiamdeema"><img src="https://img.shields.io/badge/Spotify-292449?style=for-the-badge&amp;logo=spotify&amp;logoColor=62E796" height="28" alt="Spotify" /></a>
   &nbsp;
+  <a href="https://wa.me/972594547026"><img src="https://img.shields.io/badge/WhatsApp-292449?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=62E796" height="28" alt="WhatsApp" /></a>
+  &nbsp;
   <a href="mailto:deemanidal@ieee.org"><img src="https://img.shields.io/badge/%E2%9C%89%20Email-292449?style=for-the-badge" height="28" alt="✉ Email" /></a>
   <br/><br/>
   <img src="https://img.shields.io/badge/Discord%3A%20deema__nidal-292449?style=for-the-badge&amp;logo=discord&amp;logoColor=B8B3FF" height="28" alt="Discord: deema_nidal" /><br/>
